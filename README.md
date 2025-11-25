@@ -1,2 +1,2 @@
 # Movie-Recommendation-System
-Null
+A content based movie recommender system using cosine similarity
